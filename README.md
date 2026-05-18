@@ -3,15 +3,12 @@
 </div>
 
 # 💫 About Me:
-I am a third year at the University of Virginia where I major in Computer Science in the school of engineering and minor in data science and general business. I love to code in my free time and am always looking to sharpen my skills. Reach out if you want to get in contact!
+I am a rising fourth year at the University of Virginia where I major in Computer Science in the school of engineering and minor in data science and general business. I love to code in my free time and am always looking to sharpen my skills. Reach out if you want to get in contact!
 
-🔭 What I am currently working on/planning to work on:
-* Trading bot based on twitter sentiment
-* DJ Sidecar which aims to aid a DJ as they are performing/mixing
-* CaddyAI: an app that helps users how to play certain holes
+Contact me at either nadellasrikar@gmail.com or nqk7sp@virginia.edu
 
 
-🌱 I’m currently learning machine learning, investment banking methodologies, financial ratings, LLMs, and how to fix my short game in golf<br>
+🌱 I’m currently learning AI, LLMs, and how to fix my short game in golf<br>
 💬 Ask me about my projects, hobbies, and goals!<br>
 🏓 Hobbies: Basketball, football, golf, pickleball, racing, running, playing video games, and watching tv shows! <br>
 ⚡ Fun fact: I used to race in simulator racing tournaments!
