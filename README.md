@@ -3,16 +3,14 @@
 </div>
 
 # 💫 About Me:
-I am a rising fourth year at the University of Virginia where I major in Computer Science in the school of engineering and minor in data science and general business. I love to code in my free time and am always looking to sharpen my skills. Reach out if you want to get in contact!
+I'm a fourth-year Computer Science major at UVA's School of Engineering, minoring in data science and general business. Former SWE intern at Wells Fargo. I build backend systems and tools that turn live data into decisions, most recently Undercut, a real-time race engineer for F1 26 with a local AI debrief fact-checked against the recording.
 
-Contact me at either nadellasrikar@gmail.com or nqk7sp@virginia.edu
+Reach me at nadellasrikar@gmail.com or nqk7sp@virginia.edu
 
-
-🌱 I’m currently learning AI, LLMs, and how to fix my short game in golf<br>
-💬 Ask me about my projects, hobbies, and goals!<br>
-🏓 Hobbies: Basketball, football, golf, pickleball, racing, running, playing video games, and watching tv shows! <br>
-⚡ Fun fact: I used to race in simulator racing tournaments!
-
+🌱 I'm currently learning AI, LLMs, and how to fix my short game in golf
+💬 Ask me about my projects, hobbies, and goals!
+🏓 Hobbies: Basketball, football, golf, pickleball, racing, running, playing video games, and watching tv shows!
+⚡ Fun fact: I used to race in simulator racing tournaments. Now I build the race engineer.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/srikar-nadella/) 
