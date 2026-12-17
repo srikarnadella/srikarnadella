@@ -8,8 +8,11 @@ I'm a fourth-year Computer Science major at UVA's School of Engineering, minorin
 Reach me at nadellasrikar@gmail.com or nqk7sp@virginia.edu
 
 🌱 I'm currently learning AI, LLMs, and how to fix my short game in golf
+
 💬 Ask me about my projects, hobbies, and goals!
+
 🏓 Hobbies: Basketball, football, golf, pickleball, racing, running, playing video games, and watching tv shows!
+
 ⚡ Fun fact: I used to race in simulator racing tournaments. Now I build the race engineer.
 
 ## 🌐 Socials:
